@@ -9,6 +9,8 @@
 ## Live Project
 [eVent -- COMING SOON!](#)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/react-redux-clone/wiki/MVP-Goals-&-Wireframes)
 
