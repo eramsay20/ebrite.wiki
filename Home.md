@@ -1,5 +1,5 @@
 Welcome to the eVent wiki!
 
-DB Schema: 
+DB Schema: [click here](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema) 
 
 MVP Criteria and Wireframes:
