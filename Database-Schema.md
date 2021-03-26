@@ -1,1 +1,1 @@
-ADD SCHEMA HERE
+![Database Schema](https://lucid.app/publicSegments/view/8b80e09f-d080-4173-851f-f98b9d90c1e7/image.png)
