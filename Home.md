@@ -1,5 +1,23 @@
-Welcome to the eVent wiki!
+/ ADD IMAGE HERE /
 
-DB Schema: [click here](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema) 
+## Welcome to the eVent wiki! 
+***eVent*** is a clone of [eventbrite](https://www.eventbrite.com/) that focuses on connecting people through virtual, online events. Users come to the site to find free and paid virtual events including seminars, online gaming or networking activities. 
 
-MVP Criteria and Wireframes: [click here](https://github.com/eramsay20/react-redux-clone/wiki/MVP-Goals-&-Wireframes)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+## Live Project
+[eVent -- COMING SOON!](#)
+
+## Planning Phase
+[MVP Features & Outline](https://github.com/eramsay20/react-redux-clone/wiki/MVP-Goals-&-Wireframes)
+
+[Database Schema](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema)
+
+[User Stories -- COMING SOON!](#)
+
+[Frontend Routes -- COMING SOON!](#)
+
+[API Routes -- COMING SOON!](#)
+
+
