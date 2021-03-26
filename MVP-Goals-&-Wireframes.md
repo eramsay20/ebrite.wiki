@@ -44,7 +44,7 @@ NOTE: Extend this navbar to all other pages
 - Categories nav bar below feature bar stretches across the page with links to categories
 - See clickable event cards by category (20 / page)
 
-![Main page screenshot](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/create-event.png?raw=true)
+![Main page screenshot](https://github.com/eramsay20/react-redux-clone/blob/master/wiki-resources/main-page.png?raw=true)
 
 ## 3. Event Page
   - Displays event photo, title, host, date/time, price, and 1-2 paragraph description
