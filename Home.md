@@ -1,1 +1,5 @@
-Welcome to the react-redux-clone wiki!
+Welcome to the eVent wiki!
+
+DB Schema: 
+
+MVP Criteria and Wireframes:
