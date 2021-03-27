@@ -16,7 +16,7 @@
 
 [Database Schema](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema)
 
-[User Stories -- COMING SOON!](#)
+[User Stories](https://github.com/eramsay20/ebrite/wiki/User-Stories)
 
 [Frontend Routes -- COMING SOON!](#)
 
