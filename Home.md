@@ -18,7 +18,7 @@
 
 [User Stories](https://github.com/eramsay20/ebrite/wiki/User-Stories)
 
-[Frontend Routes -- COMING SOON!](#)
+[Frontend Routes](https://github.com/eramsay20/ebrite/wiki/Frontend-Routes)
 
 [API Routes -- COMING SOON!](#)
 
