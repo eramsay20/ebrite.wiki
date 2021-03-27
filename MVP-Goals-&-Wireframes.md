@@ -1,7 +1,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 # MVP Features:
-### AA Required
+### Core
 - Events - display clickable event 'cards' with summary info
 - Registration (tickets) - ability to register for an event
 - Categories - have multiple categories to choose from
@@ -10,7 +10,7 @@
   - Stretch: GMaps Integration
 
 
-### Additional Stretch / Future Implementation Goals
+### Stretch / Future Implementation
 - Create an event 
   - Event creation form
   - Place to 
