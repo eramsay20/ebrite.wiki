@@ -24,7 +24,7 @@ Event page:
 As a registered and signed in user, I want to be able to do everything an unregistered user can do, plus...
 
 Navigation Bar (site wide):
-  - Should show logo, search bar (placeholder, stretch), Profile
+  - Should show logo, search bar (placeholder, stretch), Profile, Logout
 
 Event Page:
   - After clicking to register for an event, I am immediately directed to a Registration page to select my ticket count, see my expense total and confirm my registration to the event
