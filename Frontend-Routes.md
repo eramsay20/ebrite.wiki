@@ -1,20 +1,20 @@
 ## Across the Site
 
-Main: /
+Main: '/'
 
-Event: /events/:id
+Event: '/events/:id'
 
-Registration: /events/:id/register
+Registration: '/events/:id/register'
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## User Centric
 
-/users/login
+Login: '/users/login'
 
-/users/signup
+Signup: '/users/signup'
 
-/users/profile (grab id from logged in state)
+Profile: '/users/profile' (grab id from logged in state)
 
 
