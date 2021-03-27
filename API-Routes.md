@@ -10,10 +10,10 @@
 
 ------------------------------------------------------
 
-## 3. STRETCH Add an event to user's favorites
+## 3. STRETCH: Add an event to user's favorites
 - POST /api/users/favorite
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 4. STRETCH Remove an event to user's favorites
+## 4. STRETCH: Remove an event to user's favorites
 - DELETE /api/users/favorite
