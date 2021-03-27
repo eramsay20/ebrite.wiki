@@ -20,6 +20,6 @@
 
 [Frontend Routes](https://github.com/eramsay20/ebrite/wiki/Frontend-Routes)
 
-[API Routes -- COMING SOON!](#)
+[API Routes](https://github.com/eramsay20/ebrite/wiki/API-Routes)
 
 
