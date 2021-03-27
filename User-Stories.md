@@ -1,20 +1,21 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## Visiting Pages (Unregistered, Unauthorized)
-As an unregistered and unauthorized user, I want to be able to visit ebrite to find virtual events to attend.
+As an unregistered and unauthorized user, I want to be able to visit ebrite to browse virtual events to attend.
 
-Navigation Bar:
+Navigation Bar (site wide):
   - Should show logo, search bar (placeholder, stretch), Log In, and Sign Up
 
-When I'm on the home page:
+Home Page:
   - I want to see a welcome banner
   - I want to see a categories bar below the welcome banner with categories to choose from
     - I would like to be able to see upcoming events by default
   - I want to click on a category and dynamically see new event cards related to the given category
   - I want to be able to click directly on an event card to go directly to the related Event page.
 
-When I'm on a specific Event page:
+Event page:
   - I would like to be able to see an overview summary of the event, image, title, host name, datetime, ticket price and registration link
+  - As an unregistered user, when I click to register I am prompted to create an account with ebrite and must log in to continue
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -22,8 +23,17 @@ When I'm on a specific Event page:
 ## Visiting Pages (Registered, Authorized)
 As a registered and signed in user, I want to be able to do everything an unregistered user can do, plus...
 
-Navigation Bar:
+Navigation Bar (site wide):
   - Should show logo, search bar (placeholder, stretch), Profile
+
+Event Page:
+  - After clicking to register for an event, I am immediately directed to a Registration page to select my ticket count, see my expense total and confirm my registration to the event
+
+Profile Page: 
+ - Show my account info, allow me to update it, or delete it entirely
+ - Show my favorited events (STRETCH)
+ - Show my registered events
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -32,11 +42,11 @@ Navigation Bar:
 As an unregistered and unauthorized user, I want to be able to sign up for ebrite via a sign-up form.
 
 When I'm on the /signup page:
-  - I would like to be able to enter my username, email, password and confirmed password, name, number on a clearly laid out form with a submit button.
-    - I would like the website to log me in upon successful completion of the sign-up form and redirect home.
-
+  - I would like to be able to enter my username, email, password, confirmedPassword, name, and number on a clearly laid out form with a submit button.
+  - I would like the website to log me in upon successful completion of the sign-up form and redirect home.
   - When I enter invalid data on the sign-up form:
-    - I would like ebrite to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    - I would like ebrite to inform me of the validations I failed to pass
+    - I would like ebrite to repopulate the form with my valid entries (except my password).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -45,14 +55,11 @@ When I'm on the /signup page:
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 
 When I'm on the login page:
-- I would like to be able to enter my email OR username (credentials) and password in a clearly laid out form with two form fields and a submit button.
-  - I would like the website to log me in upon successful completion of the log-in form and send me to the main page in a logged in state that distinctly confirms I am logged in by having different elements appear on the page.
-
-- When I enter and submit invalid data in the log-in form:
-  - I would like the website to inform me I failed to pass validations
-
+- I would like to be able to enter my email OR username (i.e. credentials) and password in a clearly laid out form with two fields and a Login button.
+  - I would like the website to log me in upon successful completion send me to the main page in a logged in state that distinctly confirms I am logged in by having different elements appear in the nav bar.
+  - When I enter and submit invalid data in the log-in form I would like the website to inform me I failed to pass validations
 - As an unregistered and unauthorized user who lands on the login page, I want to be able to click a link to sign up for an ebrite account.
-  - When I’m on the /login page, I would like to see a “signup for an account” link that would send me to the ebrite signup page.
+ 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
