@@ -1,13 +1,23 @@
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 # Core - User Signup, Login and Profile
 
-Login: 'api/users/login'
+### Signup for new account (finished)
+- POST 'api/users/'
 
-Signup: 'api/users/signup'
+### Delete account (TBD)
+- DELETE 'api/users/'
 
-Profile: 'api/users/profile' (grab id from logged in state)
+### Login (finished)
+- POST 'api/session/'
+
+### Logout (finished)
+- DELETE 'api/session/'
+
+### View User Profile Page
+- GET 'api/users/profile' (grab id from logged in state)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ------------------------------------------------------
 
