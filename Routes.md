@@ -22,8 +22,11 @@
 ### Login (finished)
 - POST 'api/session/'
 
+
 ### Logout (finished)
 - DELETE 'api/session/'
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### View User Profile Page
 - GET 'api/users/profile' (grab id from logged in state)
