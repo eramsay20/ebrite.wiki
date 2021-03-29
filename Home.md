@@ -14,12 +14,12 @@
 ## Planning Phase
 [MVP Features & Outline](https://github.com/eramsay20/react-redux-clone/wiki/MVP-Goals-&-Wireframes)
 
+[User Stories](https://github.com/eramsay20/ebrite/wiki/User-Stories)
+
 [Database Schema](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema)
 
 [Routes Overview](https://github.com/eramsay20/ebrite/wiki/Routes)
 
 [React Components Overview](https://github.com/eramsay20/ebrite/wiki/Components)
-
-[User Stories](https://github.com/eramsay20/ebrite/wiki/User-Stories)
 
 
