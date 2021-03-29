@@ -44,3 +44,18 @@
 
 ### STRETCH: Remove an event from user's favorites
 - DELETE /api/users/favorite
+
+
+
+
+
+
+## Across the Site
+
+Main: '/' (
+
+Event: '/api/events/:id'
+
+Registration: '/api/events/:id/register' (requireAuth)
+
+Profile: 'api/users/profile' (requireAuth)
