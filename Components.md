@@ -13,7 +13,6 @@
 - CategoriesBar
 - EventsDisplay
 - EventCard 
-
 - UserSettings
 - FavoriteEvents
 - RegisteredEvents
