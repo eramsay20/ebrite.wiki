@@ -16,10 +16,10 @@
 
 [Database Schema](https://github.com/eramsay20/react-redux-clone/wiki/Database-Schema)
 
+[Routes Overview](https://github.com/eramsay20/ebrite/wiki/Routes)
+
+[React Components Overview](https://github.com/eramsay20/ebrite/wiki/Components)
+
 [User Stories](https://github.com/eramsay20/ebrite/wiki/User-Stories)
-
-[Frontend Routes](https://github.com/eramsay20/ebrite/wiki/Frontend-Routes)
-
-[API Routes](https://github.com/eramsay20/ebrite/wiki/API-Routes)
 
 
