@@ -8,6 +8,7 @@ Login: 'api/users/login'
 Signup: 'api/users/signup'
 
 Profile: 'api/users/profile' (grab id from logged in state)
+
 ------------------------------------------------------
 
 # Event Registration and Cancellation
