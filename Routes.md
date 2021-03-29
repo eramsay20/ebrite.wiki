@@ -13,7 +13,7 @@
 ------------------------------------------------------
 
 
-# User Signup, Login and Profile
+# User Registration, Session and Profile
 
 ### Signup for new account (finished)
 - POST 'api/users/'
@@ -40,6 +40,14 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+### STRETCH: Add an event to user's favorites (userAuth required)
+- POST /api/users/favorite
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+### STRETCH: Remove an event from user's favorites (userAuth required)
+- DELETE /api/users/favorite
+
 ------------------------------------------------------
 
 # Event Registration and Cancellation
@@ -53,16 +61,3 @@
 - DELETE /api/events/:id/registration/ 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-------------------------------------------------------
-
-
-# Add and Remove Favorite to User's Profile
-
-### STRETCH: Add an event to user's favorites (userAuth required)
-- POST /api/users/favorite
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-### STRETCH: Remove an event from user's favorites (userAuth required)
-- DELETE /api/users/favorite
