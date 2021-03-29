@@ -37,10 +37,10 @@
 
 # Add and Remove Favorite to User's Profile
 
-## 3. STRETCH: Add an event to user's favorites
+### STRETCH: Add an event to user's favorites
 - POST /api/users/favorite
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## 4. STRETCH: Remove an event to user's favorites
+### STRETCH: Remove an event from user's favorites
 - DELETE /api/users/favorite
