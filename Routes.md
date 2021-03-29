@@ -52,6 +52,11 @@
 
 # Event Registration and Cancellation
 
+### Event Registration Form Page
+- GET /api/events/:id/registration 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ### Register for a new event (userAuth required)
 - POST /api/events/:id/registration 
 
