@@ -1,23 +1,23 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# General Site Navigation
+# General Site Navigation Summary
 
-## Content Pages
-### Main: '/' 
-### Event: '/api/events/:id' 
-### User Profile: '/api/users/profile' 
+### Content Pages
+- Main: '/' 
+- Event: '/api/events/:id' 
+- User Profile: '/api/users/profile' 
 
-## Form Pages
-### User Registration: '/api/users/login'
-### User Login: '/api/users/login'
-### Event Registration: '/api/events/:id/registration' 
+### Form Pages
+- User Registration: '/api/users/login'
+- User Login: '/api/users/login'
+- Event Registration: '/api/events/:id/registration' 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ------------------------------------------------------
 
 
-# User Registration, Session and Profile
+# User Registration, Session and Profile Routes
 
 ### Signup for new account 
 - POST 'api/users/'
@@ -42,7 +42,7 @@
 
 ------------------------------------------------------
 
-# Event Registration and Cancellation
+# Event Registration and Cancellation Routes
 
 ### Register for a new event (userAuth required)
 - POST /api/events/:id/registration 
