@@ -10,7 +10,7 @@
 - ProfilePage
 
 ## SubComponents
-- CategoriesBar
+- CategoryBar
 - EventsDisplay
 - EventCard 
 - UserSettings
