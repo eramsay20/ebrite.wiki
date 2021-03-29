@@ -1,6 +1,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-# Core - User Signup, Login and Profile
+# Site Navigation
+
+### Main: '/' 
+
+### Event Page: '/api/events/:id'
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+------------------------------------------------------
+
+
+# User Signup, Login and Profile
 
 ### Signup for new account (finished)
 - POST 'api/users/'
@@ -23,39 +34,25 @@
 
 # Event Registration and Cancellation
 
-### Register for a new event
+### Register for a new event (userAuth required)
 - POST /api/events/:id/registration 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### Cancel registration for an event
+### Cancel registration for an event (userAuth required)
 - DELETE /api/events/:id/registration/ 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ------------------------------------------------------
 
+
 # Add and Remove Favorite to User's Profile
 
-### STRETCH: Add an event to user's favorites
+### STRETCH: Add an event to user's favorites (userAuth required)
 - POST /api/users/favorite
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-### STRETCH: Remove an event from user's favorites
+### STRETCH: Remove an event from user's favorites (userAuth required)
 - DELETE /api/users/favorite
-
-
-
-
-
-
-## Across the Site
-
-Main: '/' (
-
-Event: '/api/events/:id'
-
-Registration: '/api/events/:id/register' (requireAuth)
-
-Profile: 'api/users/profile' (requireAuth)
