@@ -2,11 +2,11 @@
 
 ## Pages
 - Navigation (header nav bar: logo, search, (login/signup || profile/logout)
-- LoginFormPage
-- SignupFormPage
+- LoginFormPage (made into modal)
+- SignupFormPage (made into modal)
 - MainPage
 - EventPage
-- EventFormPage
+- EventFormPage (made into modal)
 - ProfilePage
 
 ## SubComponents
