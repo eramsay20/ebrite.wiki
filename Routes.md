@@ -11,6 +11,7 @@
 - User Registration: '/api/users/login'
 - User Login: '/api/users/login'
 - Event Registration: '/api/events/:id/registration' 
+- Event Favorite: '/api/events/:id/favorite' 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -35,10 +36,10 @@
 - GET 'api/users/profile' (grab id from logged in state)
 
 ### STRETCH: Add an event to user's favorites (userAuth required)
-- POST /api/users/favorite
+- POST /api/events/favorite
 
 ### STRETCH: Remove an event from user's favorites (userAuth required)
-- DELETE /api/users/favorite
+- DELETE /api/events/favorite
 
 ------------------------------------------------------
 
