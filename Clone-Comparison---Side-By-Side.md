@@ -17,5 +17,9 @@
 ### Favorite Events
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/favoriting-events.png?raw=true)
 
+![favorite-code-1](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/ebrite-code-snippets/frontend/event-card-top-favorite-logic.png?raw=true)
+
+![favorite-code-2](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/ebrite-code-snippets/frontend/event-card-bottom-favorite-logic.png?raw=true)
+
 ### User Profile
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/profile.png?raw=true)
