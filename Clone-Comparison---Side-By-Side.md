@@ -1,5 +1,8 @@
-### Main Page - Header & Nav
+### Main Page - Header - Banner & Nav
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/main.png?raw=true)
 
 ### Main Page - Body - Event Card Display
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-card-display.png?raw=true)
+
+### Event Page 
+![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-page.png?raw=true)
