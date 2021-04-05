@@ -2,18 +2,20 @@
 
 # MVP Features:
 ### Core
-- Events - display clickable event 'cards' with summary info
-- Registration (tickets) - ability to register for an event
+- Events - display clickable event cards with summary info
 - Categories - have multiple categories to choose from
+- Registration (tickets) - ability to register for an event
 - Bookmarks - allow users to save bookmarks/favorites events they are interested in
-  - Stretch: Search functionality
-  - Stretch: GMaps Integration
 
+### Bonus/Stretch
+- Search Functionality
+- Refactor all forms (login, signup, event registration) into popup modals
 
-### Stretch / Future Implementation
-- Create an event 
-  - Event creation form
-  - Place to 
+### Future Implementation
+- Allow user to create an event 
+  - Event creation form/modal
+  - Create new event button on Nav Bar
+  - Link to user events summary where user can manage settings for their own events 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
