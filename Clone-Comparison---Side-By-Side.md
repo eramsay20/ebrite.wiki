@@ -6,3 +6,6 @@
 
 ### Event Page 
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-page.png?raw=true)
+
+### Event Page 
+![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-reg-modal.png?raw=true)
