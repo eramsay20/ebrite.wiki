@@ -12,6 +12,7 @@
 - Refactor all forms (login, signup, event registration) into popup modals
 
 ### Future Implementation
+- Full User Account CRUD (add Update, Delete)
 - Allow user to create an event 
   - Event creation form/modal
   - Create new event button on Nav Bar
