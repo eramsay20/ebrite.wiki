@@ -9,3 +9,6 @@
 
 ### Event Registration Modal
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-reg-modal.png?raw=true)
+
+### Favorite Events
+![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/favoriting-events.png?raw=true)
