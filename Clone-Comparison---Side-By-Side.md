@@ -4,6 +4,10 @@
 ### Main Page - Body - Event Card Display
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-card-display.png?raw=true)
 
+![Main-Frontend-Code](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/ebrite-code-snippets/frontend/main-header-event-display.png?raw=true)
+
+
+
 ### Event Page 
 ![Main](https://github.com/eramsay20/ebrite/blob/master/wiki-resources/eventbrite-comparison/event-page.png?raw=true)
 
